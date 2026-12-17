@@ -1,0 +1,9 @@
+# donnees regenerees par donnees.py (TP02)
+data/
+# stockage local de MLflow et modeles produits en local
+mlflow.db
+mlartifacts/
+mlruns/
+sorties/
+# Python
+__pycache__/
